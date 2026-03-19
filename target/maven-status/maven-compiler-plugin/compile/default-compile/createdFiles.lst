@@ -1,0 +1,5 @@
+com\example\ragdemo\RagDemoApplication.class
+com\example\ragdemo\controller\RagController$IngestRequest.class
+com\example\ragdemo\config\RagConfig.class
+com\example\ragdemo\controller\RagController.class
+com\example\ragdemo\service\KnowledgeService.class
